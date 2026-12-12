@@ -12,3 +12,9 @@
 - Work: Planner Agent Prototype completed - Question -> 4-5 sub-tasks
 - Files: prototype/planner.py, prototype/README.md
 - Result: Prototype working, ready for RAG in Day 5-7
+
+Day 4 - Fix - [12 Dec]
+- Planner Agent Gemini LLM se fix kiya, hardcoded hataya
+- /planner/test endpoint, database.py, test_planner.py add kiye
+- .env + requirements.txt add kiye
+- Status: Fix completed, ZIP + Demo ready for review
