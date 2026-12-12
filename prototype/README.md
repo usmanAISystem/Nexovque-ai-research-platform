@@ -18,8 +18,11 @@ Output:
 ## Next
 Day 5-7: RAG Q&A Prototype isi folder me add hoga.
 
-How to Run:
+---
+
+**How to Run**
+- Fix Version (Day 4):
 1. pip install -r requirements.txt
-2. .env me GEMINI_API_KEY dalo
-3. uvicorn prototype.main:app --reload
-4. /planner/test kholo
+2. Add your GEMINI_API_KEY in .env file
+3. Run: uvicorn prototype.main:app --reload
+4. Open /planner/test in browser and send a question
